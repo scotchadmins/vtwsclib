@@ -72,3 +72,7 @@ Anyone is welcome to contribute to the development of this plugin. There are var
 ## More useful resources
 * [vTiger Webservices Tutorials](https://wiki.vtiger.com/index.php/Webservices_tutorials)
 * [vtwsclib-1.4.pdf](http://code.vtiger.com/vtiger/vtigercrm-sdk/blob/8230a46668d007ad1f01d2a892f5378c57f328c6/vtwsclib/1.4/vtwsclib-1.4.pdf) from http://code.vtiger.com
+
+## Integration support
+
+For help connecting vTiger to another application, see [API integration services at Xirgosoft Technologies](https://xirgosoft.com/services/api-development-integration/).
